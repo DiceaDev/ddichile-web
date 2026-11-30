@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>DDI Chile · Apps y sitios web a la medida</title>
+  <meta name="description" content="DDI Chile diseña y desarrolla aplicaciones móviles, sitios web y sistemas a la medida para empresas en Chile. Creadores de Pickrs, PickUP, DrivePass y Garzon Service.">
+  <meta name="theme-color" content="#0F1B2D">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="DDI Chile · Design, Development, Inspirations">
+  <meta property="og:description" content="Apps móviles, sitios web y sistemas a la medida de cómo trabaja tu empresa.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fuentes/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="cabecera">
+    <div class="envoltura cabecera__fila">
+      <a class="marca" href="#inicio" aria-label="DDI Chile, inicio">
+        <span class="marca__ddi">DDI</span><span class="marca__pais">Chile</span>
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a class="boton boton--chico" href="#contacto">Conversemos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Inicio -->
+    <section id="inicio" class="portada">
+      <div class="envoltura">
+        <h1 class="sr">DDI Chile: Design, Development, Inspirations</h1>
+        <div class="sigla" aria-hidden="true">
+          <div class="sigla__col"><span class="sigla__letra">D</span><span class="sigla__palabra">Design</span></div>
+          <div class="sigla__col"><span class="sigla__letra">D</span><span class="sigla__palabra">Development</span></div>
+          <div class="sigla__col"><span class="sigla__letra">I</span><span class="sigla__palabra">Inspirations</span></div>
+        </div>
+
+        <div class="portada__texto">
+          <p class="portada__titular">Diseñamos y desarrollamos apps y sitios web a la medida de cómo trabaja tu empresa.</p>
+          <div class="portada__lado">
+            <p>Escuchamos el requerimiento, lo convertimos en producto y lo acompañamos hasta que funciona en terreno: en la bodega, en el punto de retiro o en el bolsillo de tus clientes.</p>
+            <div class="acciones">
+              <a class="boton" href="#contacto">Cuéntanos tu proyecto</a>
+              <a class="boton boton--linea" href="#proyectos">Ver proyectos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="seccion">
+      <div class="envoltura">
+        <h2 class="seccion__titulo">Qué hacemos</h2>
+        <dl class="servicios">
+          <div class="servicio">
+            <dt>Apps móviles</dt>
+            <dd>Aplicaciones Android e iOS para equipos en terreno y para tus clientes. Lectura de códigos de barra y QR, funcionamiento sin conexión, biometría y notificaciones.</dd>
+          </div>
+          <div class="servicio">
+            <dt>Sitios web</dt>
+            <dd>Sitios corporativos y comerciales rápidos, fáciles de administrar y pensados para que el visitante te contacte o te compre.</dd>
+          </div>
+          <div class="servicio">
+            <dt>Sistemas de gestión</dt>
+            <dd>Paneles internos para cotizar, agendar, asignar personal y controlar costos, conectados con lo que tu empresa ya usa.</dd>
+          </div>
+          <div class="servicio">
+            <dt>Backend e integraciones</dt>
+            <dd>APIs seguras con autenticación por roles, separación por sucursal y registro de cada operación. Integramos con ERP y sistemas transaccionales.</dd>
+          </div>
+          <div class="servicio">
+            <dt>Diseño de producto</dt>
+            <dd>Investigamos cómo trabaja la gente que usará la herramienta y diseñamos pantallas que se entienden al primer uso, incluso con guantes y apuro.</dd>
+          </div>
+          <div class="servicio">
+            <dt>Soporte y evolución</dt>
+            <dd>Publicamos versiones, medimos el uso y seguimos mejorando el producto después del lanzamiento.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="seccion seccion--sin-borde" aria-labelledby="proyectos-titulo">
+      <div class="envoltura">
+        <h2 id="proyectos-titulo" class="seccion__titulo">Proyectos</h2>
+        <p class="seccion__intro">Productos que diseñamos, desarrollamos y mantenemos. Cada uno con su propia identidad, porque cada cliente tiene la suya.</p>
+      </div>
+
+      <article class="proyecto proyecto--pickrs">
+        <div class="envoltura proyecto__fila">
+          <div class="proyecto__cuerpo">
+            <img class="proyecto__logo" src="assets/img/proyectos/pickrs.webp" alt="Pickrs" width="240" height="80">
+            <h3 class="proyecto__lema">Picking más simple, más rápido.</h3>
+            <p>App Android para los operadores que preparan pedidos online en supermercados y centros de distribución. Guía la recolección con el escáner de códigos de barra, registra sustituciones y quiebres, arma los bultos y mide la productividad de cada turno.</p>
+            <ul class="datos">
+              <li><span>Tipo</span> App Android y backend</li>
+              <li><span>Usuarios</span> Operadores de picking en tienda</li>
+              <li><span>Tecnología</span> React, Capacitor, ML Kit</li>
+              <li><span>Estado</span> Piloto operacional</li>
+            </ul>
+          </div>
+          <div class="proyecto__visual" aria-hidden="true">
+            <div class="flujo">
+              <span>Tomar pedido</span><span>Escanear productos</span><span>Sustituir o marcar quiebre</span><span>Empacar bultos</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="proyecto proyecto--pickup">
+        <div class="envoltura proyecto__fila">
+          <div class="proyecto__cuerpo">
+            <img class="proyecto__logo proyecto__logo--ficha" src="assets/img/proyectos/pickup-color.webp" alt="PickUP Click &amp; Collect" width="240" height="56">
+            <h3 class="proyecto__lema">Pedidos listos, clientes felices.</h3>
+            <p>La app hermana de Pickrs: Pickrs prepara el pedido y PickUP lo entrega. En el punto de retiro, el equipo ve qué pedidos están listos y qué clientes llegaron, valida el retiro con un código de 6 dígitos o QR y registra la entrega.</p>
+            <ul class="datos">
+              <li><span>Tipo</span> App Android y backend</li>
+              <li><span>Usuarios</span> Equipos de puntos de retiro</li>
+              <li><span>Tecnología</span> React, Capacitor, ML Kit</li>
+              <li><span>Estado</span> En producción</li>
+            </ul>
+          </div>
+          <div class="proyecto__visual" aria-hidden="true">
+            <div class="codigo-retiro">
+              <span>Código de retiro</span>
+              <strong class="casillas"><i></i><i></i><i></i><i></i><i></i><i></i></strong>
+              <em>Validado por el servidor, nunca visible en tienda</em>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="proyecto proyecto--drivepass">
+        <div class="envoltura proyecto__fila">
+          <div class="proyecto__cuerpo">
+            <img class="proyecto__logo" src="assets/img/proyectos/drivepass.webp" alt="DrivePass" width="200" height="40">
+            <h3 class="proyecto__lema">Tu documentación, siempre contigo.</h3>
+            <p>Permiso de circulación, SOAP, revisión técnica y padrón en el teléfono, con avisos antes de que venzan y un Modo control que muestra el QR en grande. Lee las fechas de los documentos sin internet y guarda todo solo en el dispositivo, cifrado.</p>
+            <ul class="datos">
+              <li><span>Tipo</span> App móvil y sitio web</li>
+              <li><span>Usuarios</span> Conductores en Chile</li>
+              <li><span>Tecnología</span> React Native, Expo, OCR en el teléfono</li>
+              <li><span>Estado</span> Disponible para Android</li>
+            </ul>
+            <a class="enlace-claro" href="https://diceadev.github.io/drivepass/" rel="noopener">Conocer DrivePass</a>
+          </div>
+          <div class="proyecto__visual proyecto__visual--capturas">
+            <img src="assets/img/proyectos/drivepass-inicio.webp" alt="Pantalla de inicio de DrivePass con documentos vigentes y por vencer" width="180" height="333" loading="lazy">
+            <img src="assets/img/proyectos/drivepass-control.webp" alt="Modo control de DrivePass mostrando el QR del SOAP" width="180" height="333" loading="lazy">
+          </div>
+        </div>
+      </article>
+
+      <article class="proyecto proyecto--garzon">
+        <div class="envoltura proyecto__fila">
+          <div class="proyecto__cuerpo">
+            <img class="proyecto__logo" src="assets/img/proyectos/garzon.webp" alt="Garzon Service" width="240" height="59">
+            <h3 class="proyecto__lema">Sitio web y sistema de gestión para eventos.</h3>
+            <p>Sitio comercial para una empresa de garzones, bartenders y personal para eventos, con un cotizador paso a paso. Por dentro, un sistema que ordena cotizaciones, reservas, personal, calendario y la rentabilidad de cada evento.</p>
+            <ul class="datos">
+              <li><span>Tipo</span> Sitio web y sistema interno</li>
+              <li><span>Usuarios</span> Clientes y equipo administrativo</li>
+              <li><span>Tecnología</span> WordPress, PHP, Bootstrap</li>
+              <li><span>Estado</span> En desarrollo activo</li>
+            </ul>
+          </div>
+          <div class="proyecto__visual proyecto__visual--foto">
+            <img src="assets/img/proyectos/garzon-evento.webp" alt="Equipo de Garzon Service atendiendo un evento" width="900" height="600" loading="lazy">
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso" class="seccion">
+      <div class="envoltura">
+        <h2 class="seccion__titulo">Cómo trabajamos</h2>
+        <ol class="pasos">
+          <li>
+            <h3>Levantamos el requerimiento</h3>
+            <p>Conversamos con quienes usarán la herramienta y vemos el trabajo en terreno. Salimos con un alcance claro y una propuesta.</p>
+          </li>
+          <li>
+            <h3>Diseñamos</h3>
+            <p>Prototipos navegables que revisas antes de escribir código. Ajustar aquí es rápido y barato.</p>
+          </li>
+          <li>
+            <h3>Desarrollamos</h3>
+            <p>Entregas cortas que puedes probar. La seguridad va desde el primer día: permisos por rol, datos separados por sucursal y registro de cada acción.</p>
+          </li>
+          <li>
+            <h3>Probamos en terreno</h3>
+            <p>Un piloto con usuarios reales, en su lugar de trabajo, para corregir lo que solo se ve ahí.</p>
+          </li>
+          <li>
+            <h3>Lanzamos y acompañamos</h3>
+            <p>Publicamos, capacitamos y seguimos mejorando con lo que nos dice el uso diario.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+      <div class="envoltura contacto__fila">
+        <div>
+          <h2 class="contacto__titulo">¿Tienes un proceso que podría funcionar mejor?</h2>
+          <p>Cuéntanos qué necesitas. Respondemos con preguntas concretas y, si hace sentido, con una propuesta.</p>
+        </div>
+        <div class="contacto__datos">
+          <!-- PENDIENTE: confirmar correo y WhatsApp oficiales de DDI Chile -->
+          <a class="boton boton--claro" href="mailto:contacto@ddichile.cl?subject=Proyecto%20para%20DDI%20Chile">Escribir a contacto@ddichile.cl</a>
+          <p class="contacto__nota">Trabajamos con empresas de todo Chile.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="envoltura pie__fila">
+      <p><span class="marca__ddi">DDI</span> Chile. Design, Development, Inspirations.</p>
+      <p>© <span data-anio>2026</span> DDI Chile</p>
+    </div>
+  </footer>
+</body>
+</html>
