@@ -19,6 +19,8 @@
   <link rel="preload" href="assets/fuentes/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/estilos.css">
   <script src="js/main.js" defer></script>
+  <script src="js/proyectos.js" defer></script>
+  <script src="js/portafolio.js" defer></script>
 </head>
 <body>
   <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -96,97 +98,15 @@
     </section>
 
     <!-- Proyectos -->
-    <section id="proyectos" class="seccion seccion--sin-borde" aria-labelledby="proyectos-titulo">
+    <section id="proyectos" class="seccion" aria-labelledby="proyectos-titulo">
       <div class="envoltura">
         <h2 id="proyectos-titulo" class="seccion__titulo">Proyectos</h2>
         <p class="seccion__intro">Productos que diseñamos, desarrollamos y mantenemos. Cada uno con su propia identidad, porque cada cliente tiene la suya.</p>
+        <div class="grilla-proyectos" data-proyectos data-modo="destacados"></div>
+        <noscript><p>Para ver los proyectos, activa JavaScript en tu navegador.</p></noscript>
+        <p class="ver-todos" data-ver-todos hidden><a class="boton boton--linea" href="proyectos.html">Ver todos los proyectos</a></p>
       </div>
-
-      <article class="proyecto proyecto--pickrs">
-        <div class="envoltura proyecto__fila">
-          <div class="proyecto__cuerpo">
-            <img class="proyecto__logo" src="assets/img/proyectos/pickrs.webp" alt="Pickrs" width="240" height="80">
-            <h3 class="proyecto__lema">Picking más simple, más rápido.</h3>
-            <p>App Android para los operadores que preparan pedidos online en supermercados y centros de distribución. Guía la recolección con el escáner de códigos de barra, registra sustituciones y quiebres, arma los bultos y mide la productividad de cada turno.</p>
-            <ul class="datos">
-              <li><span>Tipo</span> App Android y backend</li>
-              <li><span>Usuarios</span> Operadores de picking en tienda</li>
-              <li><span>Tecnología</span> React, Capacitor, ML Kit</li>
-              <li><span>Estado</span> Piloto operacional</li>
-            </ul>
-          </div>
-          <div class="proyecto__visual" aria-hidden="true">
-            <div class="flujo">
-              <span>Tomar pedido</span><span>Escanear productos</span><span>Sustituir o marcar quiebre</span><span>Empacar bultos</span>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="proyecto proyecto--pickup">
-        <div class="envoltura proyecto__fila">
-          <div class="proyecto__cuerpo">
-            <img class="proyecto__logo proyecto__logo--ficha" src="assets/img/proyectos/pickup-color.webp" alt="PickUP Click &amp; Collect" width="240" height="56">
-            <h3 class="proyecto__lema">Pedidos listos, clientes felices.</h3>
-            <p>La app hermana de Pickrs: Pickrs prepara el pedido y PickUP lo entrega. En el punto de retiro, el equipo ve qué pedidos están listos y qué clientes llegaron, valida el retiro con un código de 6 dígitos o QR y registra la entrega.</p>
-            <ul class="datos">
-              <li><span>Tipo</span> App Android y backend</li>
-              <li><span>Usuarios</span> Equipos de puntos de retiro</li>
-              <li><span>Tecnología</span> React, Capacitor, ML Kit</li>
-              <li><span>Estado</span> En producción</li>
-            </ul>
-          </div>
-          <div class="proyecto__visual" aria-hidden="true">
-            <div class="codigo-retiro">
-              <span>Código de retiro</span>
-              <strong class="casillas"><i></i><i></i><i></i><i></i><i></i><i></i></strong>
-              <em>Validado por el servidor, nunca visible en tienda</em>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="proyecto proyecto--drivepass">
-        <div class="envoltura proyecto__fila">
-          <div class="proyecto__cuerpo">
-            <img class="proyecto__logo" src="assets/img/proyectos/drivepass.webp" alt="DrivePass" width="200" height="40">
-            <h3 class="proyecto__lema">Tu documentación, siempre contigo.</h3>
-            <p>Permiso de circulación, SOAP, revisión técnica y padrón en el teléfono, con avisos antes de que venzan y un Modo control que muestra el QR en grande. Lee las fechas de los documentos sin internet y guarda todo solo en el dispositivo, cifrado.</p>
-            <ul class="datos">
-              <li><span>Tipo</span> App móvil y sitio web</li>
-              <li><span>Usuarios</span> Conductores en Chile</li>
-              <li><span>Tecnología</span> React Native, Expo, OCR en el teléfono</li>
-              <li><span>Estado</span> Disponible para Android</li>
-            </ul>
-            <a class="enlace-claro" href="https://diceadev.github.io/drivepass/" rel="noopener">Conocer DrivePass</a>
-          </div>
-          <div class="proyecto__visual proyecto__visual--capturas">
-            <img src="assets/img/proyectos/drivepass-inicio.webp" alt="Pantalla de inicio de DrivePass con documentos vigentes y por vencer" width="180" height="333" loading="lazy">
-            <img src="assets/img/proyectos/drivepass-control.webp" alt="Modo control de DrivePass mostrando el QR del SOAP" width="180" height="333" loading="lazy">
-          </div>
-        </div>
-      </article>
-
-      <article class="proyecto proyecto--garzon">
-        <div class="envoltura proyecto__fila">
-          <div class="proyecto__cuerpo">
-            <img class="proyecto__logo" src="assets/img/proyectos/garzon.webp" alt="Garzon Service" width="240" height="59">
-            <h3 class="proyecto__lema">Sitio web y sistema de gestión para eventos.</h3>
-            <p>Sitio comercial para una empresa de garzones, bartenders y personal para eventos, con un cotizador paso a paso. Por dentro, un sistema que ordena cotizaciones, reservas, personal, calendario y la rentabilidad de cada evento.</p>
-            <ul class="datos">
-              <li><span>Tipo</span> Sitio web y sistema interno</li>
-              <li><span>Usuarios</span> Clientes y equipo administrativo</li>
-              <li><span>Tecnología</span> WordPress, PHP, Bootstrap</li>
-              <li><span>Estado</span> En desarrollo activo</li>
-            </ul>
-          </div>
-          <div class="proyecto__visual proyecto__visual--foto">
-            <img src="assets/img/proyectos/garzon-evento.webp" alt="Equipo de Garzon Service atendiendo un evento" width="900" height="600" loading="lazy">
-          </div>
-        </div>
-      </article>
     </section>
-
     <!-- Proceso -->
     <section id="proceso" class="seccion">
       <div class="envoltura">

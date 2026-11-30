@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Proyectos · DDI Chile</title>
+  <meta name="description" content="Portafolio de DDI Chile: apps móviles, sitios web y sistemas que hemos diseñado y desarrollado.">
+  <meta name="theme-color" content="#001D39">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="DDI Chile · Design, Development, Inspiration">
+  <meta property="og:description" content="Apps móviles, sitios web y sistemas a la medida de cómo trabaja tu empresa.">
+  <meta property="og:image" content="assets/img/og-imagen.png">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/img/icono-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fuentes/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/proyectos.js" defer></script>
+  <script src="js/portafolio.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="cabecera">
+    <div class="envoltura cabecera__fila">
+      <a class="marca" href="index.html">
+        <img src="assets/img/logo-ddi.webp" srcset="assets/img/logo-ddi.webp 1x, assets/img/logo-ddi@2x.webp 2x" alt="DDI Chile: Design, Development, Inspiration" width="566" height="120">
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="index.html#servicios">Servicios</a>
+        <a href="proyectos.html" aria-current="page">Proyectos</a>
+        <a href="index.html#proceso">Cómo trabajamos</a>
+        <a class="boton boton--chico" href="index.html#contacto">Conversemos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion seccion--primera" aria-labelledby="proyectos-titulo">
+      <div class="envoltura">
+        <h1 id="proyectos-titulo" class="seccion__titulo">Proyectos</h1>
+        <p class="seccion__intro">Todo lo que hemos diseñado y desarrollado: apps para equipos en terreno y para personas, sitios web y sistemas de gestión.</p>
+        <div class="filtros-barra">
+          <div class="filtros" data-filtros role="group" aria-label="Filtrar por tipo"></div>
+          <p class="filtros__contador" data-contador aria-live="polite"></p>
+        </div>
+        <div class="grilla-proyectos" data-proyectos data-modo="todos"></div>
+        <noscript><p>Para ver los proyectos, activa JavaScript en tu navegador.</p></noscript>
+      </div>
+    </section>
+
+    <section class="contacto">
+      <div class="envoltura contacto__fila">
+        <div>
+          <h2 class="contacto__titulo">¿Tu proyecto podría ser el próximo?</h2>
+          <p>Cuéntanos qué necesitas y te respondemos con preguntas concretas.</p>
+        </div>
+        <div class="contacto__datos">
+          <a class="boton boton--claro" href="index.html#contacto">Ir a contacto</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="envoltura pie__fila">
+      <p><span class="marca__ddi">DDI</span> Chile. Design, Development, Inspiration.</p>
+      <p>© <span data-anio>2026</span> DDI Chile</p>
+    </div>
+  </footer>
+</body>
+</html>

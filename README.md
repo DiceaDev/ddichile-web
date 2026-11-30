@@ -12,12 +12,21 @@ HTML, CSS y JavaScript sin dependencias ni build. Pensado para publicarse en Git
 ## Estructura
 
 ```
-index.html           Página única
+index.html           Portada (landing de una página)
+proyectos.html       Portafolio completo con filtros por tipo
 css/estilos.css      Estilos y tokens de color
 js/main.js           Menú móvil y año del pie
+js/proyectos.js      Datos de todos los proyectos (único archivo a editar)
+js/portafolio.js     Dibuja las tarjetas de proyectos y los filtros
 assets/fuentes/      Archivo variable
 assets/img/          Favicon, logos y capturas de los proyectos
 ```
+
+## Agregar un proyecto
+
+1. Copia el logo (y capturas, si hay) en `assets/img/proyectos/`.
+2. Suma una entrada en `js/proyectos.js` (los campos están explicados al inicio del archivo).
+3. Con `destacado: true` aparece en la portada (máximo 6). Cuando hay más proyectos que los que muestra la portada, aparece solo el botón "Ver todos los proyectos", que lleva a `proyectos.html` con filtros por Apps y Sitios web.
 
 ## Ver en local
 
