@@ -1,6 +1,6 @@
 # DDI Chile · sitio web
 
-Sitio corporativo de **DDI Chile** (Design, Development, Inspirations): servicios, proyectos (Pickrs, PickUP, DrivePass, Garzon Service), forma de trabajo y contacto.
+Sitio corporativo de **DDI Chile** (Design, Development, Inspiration): servicios, proyectos (Pickrs, PickUP, DrivePass, Garzon Service), forma de trabajo y contacto.
 
 ## Stack
 
@@ -29,5 +29,5 @@ python3 -m http.server 8000
 ## Pendientes
 
 - Confirmar correo (y WhatsApp si aplica) de contacto: hoy dice `contacto@ddichile.cl`.
-- Logo oficial de DDI Chile: hoy la marca es tipográfica.
+
 - Dominio y hosting definitivos.

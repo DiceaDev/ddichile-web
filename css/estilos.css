@@ -9,14 +9,14 @@
 }
 
 :root {
-  --tinta: #0F1B2D;
-  --tinta-suave: #4A5568;
+  --tinta: #001D39;        /* azul marino del logo */
+  --tinta-suave: #4F5B69;  /* gris del lema del logo, oscurecido para lectura */
   --papel: #FFFFFF;
   --niebla: #EEF1F5;
   --linea: #D5DBE3;
-  --cobalto: #1F3FD1;
-  --cobalto-hondo: #16309F;
-  --senal: #FFB627;
+  --cobalto: #0067C7;      /* azul del isotipo, con contraste AA sobre blanco */
+  --cobalto-hondo: #00519E;
+  --senal: #FE7102;        /* naranjo del isotipo */
 
   --pickrs: #032539;
   --pickrs-acento: #FA991C;
@@ -92,11 +92,12 @@ a { color: var(--cobalto); }
 @supports (backdrop-filter: blur(8px)) {
   .cabecera { background: rgba(255, 255, 255, .8); backdrop-filter: blur(8px); }
 }
-.cabecera__fila { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 16px; }
+.cabecera__fila { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 16px; }
 
-.marca { display: inline-flex; align-items: baseline; gap: 6px; color: var(--tinta); text-decoration: none; }
+.marca { display: inline-flex; align-items: center; color: var(--tinta); text-decoration: none; }
+.marca img { height: 48px; width: auto; }
+@media (max-width: 420px) { .marca img { height: 40px; } }
 .marca__ddi { font-weight: 850; font-stretch: 125%; font-size: 1.5rem; letter-spacing: -.01em; }
-.marca__pais { font-weight: 500; font-stretch: 85%; font-size: 1rem; color: var(--tinta-suave); }
 
 .menu { display: flex; align-items: center; gap: 28px; }
 .menu a:not(.boton) { color: var(--tinta); text-decoration: none; font-weight: 500; }
@@ -139,7 +140,7 @@ a { color: var(--cobalto); }
   color: var(--tinta);
   padding-top: .06em;
 }
-.sigla__col:nth-child(3) .sigla__letra { color: var(--cobalto); }
+.sigla__col:nth-child(3) .sigla__letra { color: var(--senal); }
 .sigla__palabra {
   margin: 14px 0 16px;
   font-size: clamp(.85rem, 1.6vw, 1.125rem);
