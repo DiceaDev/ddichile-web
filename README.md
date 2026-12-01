@@ -35,8 +35,18 @@ python3 -m http.server 8000
 # abrir http://localhost:8000
 ```
 
+## Publicación (GitHub Pages)
+
+URL: https://diceadev.github.io/ddichile-web/
+
+El sitio se publica desde la rama `main`, carpeta raíz (`/`), sin workflow ni build. Cada push a `main` actualiza la web en uno o dos minutos.
+
+Configuración (una sola vez): *Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / `(root)`*. GitHub Pages en repos privados requiere un plan pago; con plan gratuito el repo debe ser público.
+
+Si más adelante se usa un dominio propio, hay que actualizar las URL de `canonical`, `og:image`, `og:url`, `robots.txt` y `sitemap.xml`.
+
 ## Pendientes
 
 - Confirmar correo (y WhatsApp si aplica) de contacto: hoy dice `contacto@ddichile.cl`.
 
-- Dominio y hosting definitivos.
+- Dominio propio (opcional).
